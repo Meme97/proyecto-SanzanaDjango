@@ -1,4 +1,4 @@
-# from django.shortcuts import render  <-- esta librería no la usaremos por ahora
+# from django.shortcuts import render  <-- aun no usaremos esta librería
 from rest_framework import viewsets
 
 from .serializer import NacionalidadSerializer, AutorSerializer, ComunaSerializer, DireccionSerializer, BibliotecaSerializer, LectorSerializer, TipoCategoriaSerializer, CategoriaSerializer, LibroSerializer, PrestamoSerializer
