@@ -1,3 +1,5 @@
+# Asegura que Django agregue una barra al final de las URLs automáticamente
+APPEND_SLASH = True
 """
 Django settings for drf project.
 
@@ -37,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'rest_framework',
     'proyecto_1',
 ]
 

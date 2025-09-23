@@ -1,8 +1,46 @@
-from django.shortcuts import render
+# from django.shortcuts import render  <-- esta librería no la usaremos por ahora
+from rest_framework import viewsets
 
-# Create your views here.
+from .serializer import NacionalidadSerializer, AutorSerializer, ComunaSerializer, DireccionSerializer, BibliotecaSerializer, LectorSerializer, TipoCategoriaSerializer, CategoriaSerializer, LibroSerializer, PrestamoSerializer
+from .models import Nacionalidad, Autor, Comuna, Direccion, Biblioteca, Lector, TipoCategoria, Categoria, Libro, Prestamo
 
-from django.http import HttpResponse
+# ViewSets para cada modelo
+class NacionalidadViewSet(viewsets.ModelViewSet):
+    queryset = Nacionalidad.objects.all()
+    serializer_class = NacionalidadSerializer
 
-def home(request):
-    return HttpResponse("Proyecto Django funcionando correctamente.")
+class AutorViewSet(viewsets.ModelViewSet):
+    queryset = Autor.objects.all()
+    serializer_class = AutorSerializer
+
+class ComunaViewSet(viewsets.ModelViewSet):
+    queryset = Comuna.objects.all()
+    serializer_class = ComunaSerializer
+
+class DireccionViewSet(viewsets.ModelViewSet):
+    queryset = Direccion.objects.all()
+    serializer_class = DireccionSerializer
+
+class BibliotecaViewSet(viewsets.ModelViewSet):
+    queryset = Biblioteca.objects.all()
+    serializer_class = BibliotecaSerializer
+
+class LectorViewSet(viewsets.ModelViewSet):
+    queryset = Lector.objects.all()
+    serializer_class = LectorSerializer
+
+class TipoCategoriaViewSet(viewsets.ModelViewSet):
+    queryset = TipoCategoria.objects.all()
+    serializer_class = TipoCategoriaSerializer
+
+class CategoriaViewSet(viewsets.ModelViewSet):
+    queryset = Categoria.objects.all()
+    serializer_class = CategoriaSerializer
+
+class LibroViewSet(viewsets.ModelViewSet):
+    queryset = Libro.objects.all()
+    serializer_class = LibroSerializer
+
+class PrestamoViewSet(viewsets.ModelViewSet):
+    queryset = Prestamo.objects.all()
+    serializer_class = PrestamoSerializer
